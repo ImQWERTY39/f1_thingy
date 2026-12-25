@@ -1,0 +1,35 @@
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg" android:paddingHorizontal="14dp" android:paddingTop="12dp" android:paddingBottom="10dp" android:orientation="vertical">
+<TextView android:id="@+id/round" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="@color/sub" android:text="" android:maxLines="1" android:ellipsize="end"/>
+<TextView android:id="@+id/gp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/fg" android:text="" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical">
+<TextView android:id="@+id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="@color/sub" android:text="" />
+<TextView android:id="@+id/live" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="26sp" android:textColor="@color/fg" android:text="LIVE" android:textStyle="bold"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/timer" android:paddingStart="0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/col0" android:layout_width="26dp" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/v0" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="21dp" android:textColor="@color/fg" android:text="" android:textStyle="bold" android:fontFamily="monospace" android:fontFeatureSettings="tnum" android:maxLines="1" android:gravity="center"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="7.875dp" android:textColor="@color/sub" android:text="Weeks" android:maxLines="1" android:ellipsize="end" android:gravity="center"/>
+</LinearLayout>
+<TextView android:id="@+id/c1" android:layout_width="13dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="21dp" android:textColor="@color/fg" android:text=":" android:textStyle="bold" android:fontFamily="monospace"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/col1" android:layout_width="26dp" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/v1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="21dp" android:textColor="@color/fg" android:text="" android:textStyle="bold" android:fontFamily="monospace" android:fontFeatureSettings="tnum" android:maxLines="1" android:gravity="center"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="7.875dp" android:textColor="@color/sub" android:text="Days" android:maxLines="1" android:ellipsize="end" android:gravity="center"/>
+</LinearLayout>
+<TextView android:id="@+id/c2" android:layout_width="13dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="21dp" android:textColor="@color/fg" android:text=":" android:textStyle="bold" android:fontFamily="monospace"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/col2" android:layout_width="26dp" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/v2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="21dp" android:textColor="@color/fg" android:text="" android:textStyle="bold" android:fontFamily="monospace" android:fontFeatureSettings="tnum" android:maxLines="1" android:gravity="center"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="7.875dp" android:textColor="@color/sub" android:text="Hours" android:maxLines="1" android:ellipsize="end" android:gravity="center"/>
+</LinearLayout>
+<TextView android:id="@+id/c3" android:layout_width="13dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="21dp" android:textColor="@color/fg" android:text=":" android:textStyle="bold" android:fontFamily="monospace"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/col3" android:layout_width="26dp" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/v3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="21dp" android:textColor="@color/fg" android:text="" android:textStyle="bold" android:fontFamily="monospace" android:fontFeatureSettings="tnum" android:maxLines="1" android:gravity="center"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="9dp" android:textColor="@color/sub" android:text="Minutes" android:maxLines="1" android:ellipsize="end" android:gravity="center"/>
+</LinearLayout>
+<TextView android:id="@+id/c4" android:layout_width="13dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="21dp" android:textColor="@color/fg" android:text=":" android:textStyle="bold" android:fontFamily="monospace"/>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:id="@+id/clockBox" android:layout_width="76dp" android:layout_marginStart="-6dp" android:layout_height="wrap_content" android:orientation="vertical">
+<Chronometer android:id="@+id/clock" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="21dp" android:textColor="@color/fg" android:textStyle="bold" android:fontFamily="monospace" android:fontFeatureSettings="tnum" android:maxLines="1"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="7.875dp" android:fontFamily="monospace" android:gravity="center" android:maxLines="1" android:textColor="@color/sub" android:text="Minutes Seconds"/>
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<TextView android:id="@+id/nextRace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/sub" android:text="" android:maxLines="1" android:ellipsize="end"/>
+</LinearLayout>

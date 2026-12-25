@@ -1,0 +1,36 @@
+name: Build debug APK
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scrape F1 schedule
+        run: python3 scrape.py
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+      - name: Save schedule
+        run: |
+          test -f app/src/main/assets/schedule.json || { echo "No schedule file, see the scrape step"; exit 0; }
+          git add app/src/main/assets/schedule.json
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git commit -m "Update F1 schedule"
+          git push
+      - if: github.event_name != 'schedule'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - if: github.event_name != 'schedule'
+        uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.9" }
+      - if: github.event_name != 'schedule'
+        run: gradle assembleDebug
+      - if: github.event_name != 'schedule'
+        uses: actions/upload-artifact@v4
+        with: { name: f1-countdown-debug, path: app/build/outputs/apk/debug/app-debug.apk }
